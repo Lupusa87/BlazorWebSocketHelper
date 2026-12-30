@@ -1,5 +1,15 @@
 # Blazor WebSocket Helper
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+> It targets .NET 5. It relies on `IJSUnmarshalledRuntime`, which Microsoft has made obsolete. Do not use it with .NET 9 and later.
+
+Use [`ClientWebSocket`](https://learn.microsoft.com/dotnet/api/system.net.websockets.clientwebsocket) instead. It is built into .NET and works in Blazor WebAssembly.
+
+The original documentation is below, for reference.
+
+---
+
 ![](https://placehold.it/15/ffffff/000000?text=+)  
 
 ![](https://placehold.it/15/4747d1/000000?text=+) 
@@ -121,4 +131,3 @@ For example this helper was used [here](https://lupblazordemos.z13.web.core.wind
 
 You can see code [here](https://github.com/Lupusa87/LupusaBlazorProjects/blob/master/BlazorApp1/Pages/WebSocketPage.cshtml)
 
-Any PRs are welcome.
